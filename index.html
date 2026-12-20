@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kemlem Asitimbay | Short-form video and social</title>
+<meta name="description" content="Kemlem Asitimbay scripts, films, and edits short-form video for TikTok, Instagram, and paid social, and is looking for a social media editor role.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+:root{
+  color-scheme: light;
+  --bg:#ffffff; --ink:#1a1a1a; --muted:#6b6b6b; --line:#e4e4e4; --ph:#efefef;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+a{color:inherit}
+.wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+header{display:flex;justify-content:space-between;align-items:baseline;padding:28px 0}
+header .name{font-weight:600;text-decoration:none}
+nav a{margin-left:24px;text-decoration:none;color:var(--muted)}
+nav a:hover,nav a:focus-visible{color:var(--ink);text-decoration:underline}
+.intro{padding:72px 0 64px;max-width:640px}
+h1{font:500 40px/1.2 Georgia,"Times New Roman",serif;margin:0 0 20px;letter-spacing:-.01em}
+.intro p{margin:0 0 12px;color:var(--muted)}
+h2{font:500 26px/1.3 Georgia,"Times New Roman",serif;margin:0 0 8px}
+section{padding:40px 0;border-top:1px solid var(--line)}
+.sub{color:var(--muted);margin:0 0 28px}
+h3{font-size:17px;font-weight:600;margin:32px 0 16px}
+.reels{display:grid;grid-template-columns:repeat(5,1fr);gap:20px 16px;list-style:none;padding:0;margin:0}
+.reels a{text-decoration:none;display:block}
+.thumb{aspect-ratio:9/16;background:var(--ph);margin-bottom:10px;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.reels .t{font-size:15px;line-height:1.35;font-weight:500;display:block}
+.reels .m{font-size:13px;color:var(--muted)}
+.reels .m span{margin-right:12px}
+.reels a:hover .t,.reels a:focus-visible .t{text-decoration:underline}
+.contact p{margin:0 0 6px}
+footer{padding:32px 0 48px;color:var(--muted);font-size:14px}
+@media(max-width:860px){.reels{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:560px){
+  .reels{grid-template-columns:repeat(2,1fr)}
+  h1{font-size:32px}
+  nav a{margin-left:16px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="name" href="#top">Kemlem Asitimbay</a>
+    <nav>
+      <a href="#content">Content</a>
+      <a href="resume.pdf" target="_blank" rel="noopener">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <div class="intro">
+      <h1>I edit short-form video for social media.</h1>
+      <p>I work behind the camera, scripting, filming, and editing videos for TikTok, Instagram, and paid social. I'm looking for a full-time social media editor role. Below is some of the content I've edited, scripted, and filmed.</p>
+    </div>
+
+    <section id="content">
+      <h2>Short-form content</h2>
+      <p class="sub">Select a video to watch it on Instagram or TikTok.</p>
+
+      <div id="groups"></div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p><a href="mailto:asitimbaykemlem@gmail.com">asitimbaykemlem@gmail.com</a></p>
+      <p><a href="https://www.linkedin.com/in/kemlemasitimbay/" target="_blank" rel="noopener">LinkedIn</a></p>
+    </section>
+  </main>
+
+  <footer>Kemlem Asitimbay</footer>
+</div>
+
+<script>
+// Edit this list. Each group is a heading with a grid of videos.
+// "thumb" is the path to a cover image in the covers folder. Leave it out for a gray box.
+const groups = [
+  {name:"Uncommon Goods", reels:[
+    {title:"Tiny Tarot Deck Necklace handmade in Colorado", date:"", views:"",
+     url:"https://www.tiktok.com/@uncommongoods/video/7618980635054509326",
+     thumb:"covers/tiny-tarot-necklace.jpg"},
+    {title:"A Life\'s Work Honeybee Necklace handmade in Massachusetts", date:"", views:"",
+     url:"https://www.tiktok.com/@uncommongoods/video/7655524060931050782",
+     thumb:"covers/beekeeping.jpg"},
+    {title:"Majolica Salsa Turtles handmade in Mexico", date:"", views:"",
+     url:"https://www.tiktok.com/@uncommongoods/video/7692986821084466463",
+     thumb:"covers/majolica-salsa-turtles.jpg"},
+    {title:"The New Yorker gift edit", date:"", views:"",
+     url:"https://www.tiktok.com/@uncommongoods/video/7711573584300248350",
+     thumb:"covers/new-yorker-gift-edit.jpg"},
+    {title:"Snowflake necklace", date:"", views:"",
+     url:"https://www.tiktok.com/@uncommongoods/video/7706564684299750687",
+     thumb:"covers/snowflake-necklace.jpg"},
+    {title:"Morel Mushroom Mug handmade in Milwaukee", date:"", views:"",
+     url:"https://www.tiktok.com/@uncommongoods/video/7701085147717913886",
+     thumb:"covers/morel-mushroom-mug.jpg"},
+    {title:"Linzer cookies from Vienna Cookie Company", date:"", views:"",
+     url:"https://www.tiktok.com/@uncommongoods/video/7670332805913546014",
+     thumb:"covers/vienna-linzer-cookies.jpg"},
+    {title:"The foodie gift edit", date:"", views:"",
+     url:"https://www.tiktok.com/@uncommongoods/video/7716405747784944926",
+     thumb:"covers/foodie-gift-edit.jpg"},
+    {title:"Uncommon Goods Pop-up", date:"", views:"",
+     url:"https://www.instagram.com/reel/Dg0b1ITxxTc/",
+     thumb:"covers/aesthetic-shop.jpg"},
+    {title:"Off the Vine Hand Soap handmade in Lebanon", date:"", views:"",
+     url:"https://www.instagram.com/reel/DctUYX4uQ7K/",
+     thumb:"covers/black-grapes.jpg"}
+  ]}
+];
+const root = document.getElementById("groups");
+groups.forEach(g => {
+  const h = document.createElement("h3");
+  h.textContent = g.name;
+  const ul = document.createElement("ul");
+  ul.className = "reels";
+  g.reels.forEach(r => {
+    const meta = [r.date, r.views && r.views + " views"].filter(Boolean);
+    const li = document.createElement("li");
+    li.innerHTML = '<a href="' + r.url + '"' + (r.url === "#" ? '' : ' target="_blank" rel="noopener"') + '>' +
+      '<div class="thumb">' + (r.thumb ? '<img src="' + r.thumb + '" alt="" loading="lazy">' : '') + '</div>' +
+      '<span class="t"></span><span class="m"></span></a>';
+    li.querySelector(".t").textContent = r.title;
+    meta.forEach(t => { const sp = document.createElement("span"); sp.textContent = t; li.querySelector(".m").appendChild(sp); });
+    ul.appendChild(li);
+  });
+  root.append(h, ul);
+});
+</script>
+</body>
+</html>
